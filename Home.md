@@ -11,17 +11,14 @@ The tool used for the analysis is Tableau and excel. The format for the dataset 
 **Step 1**: Preprocessing the Data
 Since not all the columns are needed for the analysis, Tableau was used to filter, pivot and hide other columns that is not needed. 
 
-Analysis/Visualization 
-1) 
-
-
+**Step 2**: Analysis/Visualization 
 Maximum and Minimum direct funding for a given year.
 ![Max FDI Sector](https://github.com/leksdap/fdi_report/blob/main/Max%20FDI%20Sector.png)
 Fig 1. Maximum FDI sector
-...Explanation
+
 ![Min FDI Sector](https://github.com/leksdap/fdi_report/blob/main/Min%20FDI%20Sector.png)
 Fig 2. Minimum FDI Sector
-
+Explanation: Fig 1 and Fig 2 show the Maximum and minimum direct funding for all the years combined.  
 Overall trend from year to year.
 ![Overall Trend from Year to Year: Selection can be done for each sector ](https://github.com/leksdap/fdi_report/blob/main/Trends%20from%20Year%20to%20Year.png)
 
@@ -29,6 +26,7 @@ Fig 3. Overall Trend from Year to Year: Selection can be done for each sector
 
 Sectors reported highest growth in the past five (5) years
 ![Highest Growth](https://github.com/leksdap/fdi_report/blob/main/Highest%20Growth.png)
+
 Fig 4. Highest Growth in Past 5 years
 
 Sectors reported highest decline in the past five (5) years
@@ -59,6 +57,7 @@ Fig 9.
 
 
 # Results
+Step 3:
 ![Overall Visualization](https://github.com/leksdap/fdi_report/blob/main/Dashboard.PNG)
 
 Fig 10. 
