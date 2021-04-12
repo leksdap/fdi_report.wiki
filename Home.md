@@ -16,7 +16,9 @@ Analysis/Visualization
 
 
 Maximum and Minimum direct funding for a given year.
-
+![Max FDI Sector](https://github.com/leksdap/fdi_report/blob/main/Max%20FDI%20Sector.png)
+Fig 1. Maximum FDI sector
+...Explanation
 Overall trend from year to year.
 
 Sectors reported highest growth in the past five (5) years
