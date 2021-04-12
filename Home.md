@@ -8,7 +8,7 @@ This project is based on analysis of the Foreign Direct Investment (FDI) Dataset
 The tool used for the analysis is Tableau and excel. The format for the dataset is .csv. Excel was used to display the data before importing to Tableau. Tableau was used to preprocess the data, create visualization, create dashboard and predictive analysis.  
 
 #
-Step 1: Preprocessing the Data
+**Step 1**: Preprocessing the Data
 Since not all the columns are needed for the analysis, Tableau was used to filter, pivot and hide other columns that is not needed. 
 
 Analysis/Visualization 
