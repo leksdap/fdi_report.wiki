@@ -19,18 +19,39 @@ Maximum and Minimum direct funding for a given year.
 ![Max FDI Sector](https://github.com/leksdap/fdi_report/blob/main/Max%20FDI%20Sector.png)
 Fig 1. Maximum FDI sector
 ...Explanation
+![Min FDI Sector](https://github.com/leksdap/fdi_report/blob/main/Min%20FDI%20Sector.png)
+Fig 2. Minimum FDI Sector
+
 Overall trend from year to year.
+![Overall Trend from Year to Year: Selection can be done for each sector](https://github.com/leksdap/fdi_report/blob/main/Trends%20from%20Year%20to%20Year.png)
+Fig 3. Overall Trend from Year to Year: Selection can be done for each sector
 
 Sectors reported highest growth in the past five (5) years
+https://github.com/leksdap/fdi_report/blob/main/Highest%20Growth.png
+Fig 4. 
 
 Sectors reported highest decline in the past five (5) years
+https://github.com/leksdap/fdi_report/blob/main/Highest%20Decline.png
+Fig 5.
 
 Sector with the most variation overall
+https://github.com/leksdap/fdi_report/blob/main/Variation.png
+Fig 6.
+
 
 Proportion of investment between sectors from the FDI perspective 
+https://github.com/leksdap/fdi_report/blob/main/Proportion%20of%20FDI.png
+Fig 7. 
 
 Clusters present in the data
+https://github.com/leksdap/fdi_report/blob/main/Clusters.png
+Fig 8. 
 
 Forecast trend for following year
+https://github.com/leksdap/fdi_report/blob/main/Trend%20Forecast.png
+Fig 9.
+
 
 # Results
+![Overall Visualization](https://github.com/leksdap/fdi_report/blob/main/Dashboard.PNG)
+Fig 10. 
