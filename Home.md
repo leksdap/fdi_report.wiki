@@ -19,14 +19,17 @@ Fig 1. Maximum FDI sector
 
 ![Min FDI Sector](https://github.com/leksdap/fdi_report/blob/main/Min%20FDI%20Sector.png)
 Fig 2. Minimum FDI Sector
-Explanation: Fig 1 and Fig 2 show the Maximum and minimum direct funding for all the years combined.  
+
+**Explanation:** Fig 1 and Fig 2 show the Maximum and minimum direct funding for all the years combined.  
 Overall trend from year to year.
+
 
 2. Overall Trend from Year to Year
 
 ![Overall Trend from Year to Year: Selection can be done for each sector ](https://github.com/leksdap/fdi_report/blob/main/Trends%20from%20Year%20to%20Year.png)
 
 Fig 3. Overall Trend from Year to Year: Selection can be done for each sector
+
 
 3. Sectors reported highest growth and decline in the past five (5) years
 
@@ -49,6 +52,7 @@ Explanation:
 Fig 6.
 
 Explanation: 
+
 
 5. Proportion of investment between sectors from the FDI perspective 
 
