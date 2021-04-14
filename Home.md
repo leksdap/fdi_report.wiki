@@ -45,7 +45,8 @@ Explanation:
 
 4. Sector with the most variation overall
 
-[https://github.com/leksdap/fdi_report/blob/main/Variation.png](Sector with most variation overall)
+![Sector with most variation](https://github.com/leksdap/fdi_report/blob/main/Variation.png)
+
 
 Fig 6.
 
